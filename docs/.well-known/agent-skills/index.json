@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "legit-verifier",
+      "type": "archive",
+      "description": "Use this skill when verifying repository signatures.",
+      "url": "./skill.tgz",
+      "digest": "sha256:ba0dab86360ae91db3538eb7bbf67cc9850cc1e553f977e2a468d79eca158249"
+    }
+  ]
+}
